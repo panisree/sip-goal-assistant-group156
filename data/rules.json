@@ -1,0 +1,24 @@
+{
+  "_note": "Business rules for the SIP assistant (sample rules written by Group 156).",
+  "monthly_amount": {"min": 500, "max": 1000000},
+  "target_amount": {"min": 10000, "max": 1000000000},
+  "horizon_months": {"min": 6, "max": 480},
+  "sip_day": {"min": 1, "max": 28},
+  "mandate_processing_days": 7,
+  "goal_types": {
+    "retirement": "Retirement",
+    "child_education": "Child's education",
+    "house": "House / home down-payment",
+    "car": "Car purchase",
+    "vacation": "Vacation / travel",
+    "wedding": "Wedding",
+    "emergency_fund": "Emergency fund",
+    "wealth_creation": "Wealth creation",
+    "other": "Other goal"
+  },
+  "risk_suggestion_by_horizon": [
+    {"max_years": 3, "profile": "conservative"},
+    {"max_years": 7, "profile": "moderate"},
+    {"max_years": 99, "profile": "aggressive"}
+  ]
+}
